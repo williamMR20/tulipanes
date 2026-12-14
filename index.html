@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf1f2">
+  <meta name="description" content="Un ramo de tulipanes rosados y una carta para Indi.">
+  <title>Tulipanes para Indi</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="carta.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <div class="frame">
+      <section class="dedication" aria-labelledby="title">
+        <div class="recipient"><span aria-hidden="true">✦</span> Para Indi</div>
+        <h1 id="title">Tulipanes<br><em>para ti.</em></h1>
+        <p class="intro">Hoy me acordé de ti y quise regalarte un ramo de tulipanes rosados, de esos que te alegran el día con solo mirarlos.</p>
+        <button class="open-letter" type="button" aria-haspopup="dialog">
+          <span class="envelope" aria-hidden="true"></span> Abrir mi carta
+        </button>
+      </section>
+      <figure class="bouquet">
+        <img src="tulipanes.webp" width="1050" height="1312" alt="Ramo de tulipanes rosados atado con un lazo de satén">
+      </figure>
+    </div>
+    <footer>
+      <span>Con cariño, Will</span>
+      <span class="footer-flower" aria-hidden="true">✿</span>
+    </footer>
+  </main>
+
+  <dialog class="letter" aria-labelledby="letter-title">
+    <form method="dialog"><button class="close-letter" aria-label="Cerrar carta" autofocus>×</button></form>
+    <span class="letter-flower" aria-hidden="true">✿</span>
+    <h2 id="letter-title">Indi,</h2>
+    <p>Si hoy pudiera dejarte algo en la puerta, sería un ramo de tulipanes rosados con una notita escondida entre los tallos.</p>
+    <p>La notita diría algo sencillo: me encanta cómo, cuando estoy contigo, hasta un día cualquiera termina teniendo algo bonito que recordar.</p>
+    <p class="signature">Te quiero,<br>Will</p>
+  </dialog>
+</body>
+</html>
